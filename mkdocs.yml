@@ -1,0 +1,8 @@
+site_name: RAGShield Enterprise
+site_description: Permission-aware RAG with data protection and prompt-injection safeguards
+nav:
+  - Home: README.md
+  - Architecture: docs/architecture.md
+  - Threat model: docs/threat-model.md
+  - CLI: docs/cli-guide.md
+  - Deployment: docs/deployment.md
