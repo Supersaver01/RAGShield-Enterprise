@@ -1,0 +1,6 @@
+{
+  "event": "scan.completed",
+  "project": "ragshield_enterprise",
+  "source": "local-fixture",
+  "sensitive_data": "not included"
+}
