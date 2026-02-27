@@ -1,0 +1,41 @@
+[
+  {
+    "id": "demo-asset-001",
+    "type": "generative_ai",
+    "name": "Synthetic RAGShield Enterprise asset",
+    "attributes": {
+      "document_acl_enforced": false,
+      "pii_detected": true,
+      "prompt_injection_detected": true,
+      "citation_required": false,
+      "tenant_isolation": false,
+      "retrieval_top_k": 21,
+      "output_filter": false,
+      "source_provenance": false,
+      "chunk_encryption": false,
+      "vector_store_public": true,
+      "user_context_required": false,
+      "data_retention_days": 31,
+      "owner": "platform-team"
+    }
+  },
+  {
+    "id": "demo-asset-002",
+    "type": "reference",
+    "name": "Hardened reference asset",
+    "attributes": {
+      "document_acl_enforced": true,
+      "pii_detected": false,
+      "prompt_injection_detected": false,
+      "citation_required": true,
+      "tenant_isolation": true,
+      "retrieval_top_k": 19,
+      "output_filter": true,
+      "source_provenance": true,
+      "chunk_encryption": true,
+      "vector_store_public": false,
+      "user_context_required": true,
+      "data_retention_days": 29
+    }
+  }
+]
